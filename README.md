@@ -23,19 +23,18 @@ It can understand user queries and use tools (functions) to solve problems.
 
 ---
 ## Example :
-Ask me anything--> 7 + 3
-Output: The sum is 10
 
-Ask me anything--> is 29 prime
-Output: Yes, it is a prime number
+Ask me anything--> 7 + 3  
+Output: The sum is 10  
 
-Ask me anything--> price of bitcoin
-Output:  Bitcoin Price: $76546
+Ask me anything--> is 29 prime  
+Output: Yes, it is a prime number  
 
-
-
+Ask me anything--> price of bitcoin  
+Output: Bitcoin Price: $76546  
 
 
-### 1. Install dependencies
-```bash
-npm install
+
+
+
+
